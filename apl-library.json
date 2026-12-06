@@ -1,0 +1,20 @@
+{
+  "name": "neptune",
+  "package": "neptune",
+  "version": "1.0.0",
+  "title": "مكتبة neptune — مكتبة neptune للغة APL للغة APL",
+  "description": "مكتبة neptune للغة APL. كلمات عربية للغة APL تلف حزمة neptune.",
+  "entry": "neptune_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "neptune"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "neptune"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-neptune"
+}
