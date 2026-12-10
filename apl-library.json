@@ -3,7 +3,7 @@
  "package": "neptune",
  "version": "1.0.0",
  "title": "مكتبة neptune للغة APL",
- "description": "مكتبة neptune للغة APL. كلمات عربية للغة APL تلف حزمة neptune.",
+ "description": "تتبّع تجارب التعلّم الآلي على Neptune بأسماء عربية: السمات والأنواع والاستعلام.",
  "entry": "neptune_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
